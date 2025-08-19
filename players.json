@@ -1,0 +1,52 @@
+{
+  "players": [
+    {
+      "name": "Laura",
+      "email": "lauraarodriguez11@gmail.com"
+    },
+    {
+      "name": "Santi",
+      "email": "santipuyol03@gmail.com"
+    },
+    {
+      "name": "Carlos",
+      "email": "carloscm311@gmail.com"
+    },
+    {
+      "name": "Lucia",
+      "email": "luciatelosanchez2001@gmail.com"
+    },
+    {
+      "name": "Julia",
+      "email": "jfernandezm00@gmail.com"
+    },
+    {
+      "name": "Marina D.",
+      "email": "marinadiazfernandez28@gmail.com"
+    },
+    {
+      "name": "Marina P.",
+      "email": "marinapolo5c@gmail.com"
+    },
+    {
+      "name": "Álvaro",
+      "email": "amecor0110@gmail.com"
+    },
+    {
+      "name": "Pablo",
+      "email": "pablofernandelu@gmail.com"
+    },
+    {
+      "name": "Erik",
+      "email": "erikdelacruzoieni@gmail.com"
+    },
+    {
+      "name": "Sebas",
+      "email": "sebasalfonso420@gmail.com"
+    },
+    {
+      "name": "Juampe",
+      "email": "jp4coba@gmail.com"
+    }
+  ]
+}
